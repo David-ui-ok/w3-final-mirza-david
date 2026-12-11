@@ -1,6 +1,10 @@
 @import "tailwindcss";
 
+@plugin "@tailwindcss/typography";
 @plugin "daisyui" {
   themes: aqua --default;
 }
 
+body {
+  font-family: 'Audiowide', sans-serif;
+}
