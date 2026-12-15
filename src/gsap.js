@@ -1,13 +1,20 @@
-import gsap from "gsap"
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export function gsapAnimations() {
+  gsap.from(".card-animation", {
+    opacity: 0,
+    y: 50,
+    duration: 1,
+    stagger: 0.5,
+    ease: "power2.out",
 
-  // Code GSAP ici. Exemple :
-
-  // gsap.from(".boite", { 
-  //   x: 200, 
-  //   rotation: 90, 
-  //   duration: 1.5 
-  // })
-
+    scrollTrigger: {
+      trigger: ".card-animation",
+      start: "top 100%",
+      toggleActions: "play none none none",
+    },
+  });
 }
