@@ -6,10 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Acceuil</title>
   </head>
-  <header></header>
   <body>
-    <div
-      class="max-lg:collapse bg-base-200 lg:mb-48 shadow-sm w-full rounded-md"
+  <header>
+    
+  </header>
+        <div
+      class="max-lg:collapse bg-base-200 shadow-sm w-full rounded-md"
     >
       <input id="navbar-1-toggle" class="peer hidden" type="checkbox" />
       <label
@@ -39,21 +41,40 @@
         </div>
         <div class="navbar-center hidden lg:flex">
           <ul class="menu menu-horizontal px-1">
-            <li><button>Acceuil</button></li>
-            <li><button>Jeu</button></li>
-            <li><button>Contact</button></li>
+            <li><a href="./index.html">Acceuil</a></li>
+            <li><a href="./jeu.html">Jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
       </div>
 
       <div class="collapse-content lg:hidden z-1">
         <ul class="menu">
-          <li><button>Acceuil</button></li>
-          <li><button>Jeu</button></li>
-          <li><button>Contact</button></li>
+          <li><a href="./index.html">Acceuil</a></li>
+          <li><a href="./jeu.html">Jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
         </ul>
       </div>
     </div>
+    
+<div
+  class="hero min-h-screen"
+  style="background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);"
+>
+  <div class="hero-overlay"></div>
+  <div class="hero-content text-neutral-content text-center">
+    <div class="max-w-md">
+      <h1 class="mb-5 text-5xl font-bold">À propos du jeu</h1>
+      <p class="mb-5">
+        Geometry Dash est un jeu de plateforme rythmique développé par RobTop Games.
+        Le joueur contrôle un cube qui doit éviter des obstacles et franchir des niveaux
+        en synchronisation avec la musique. Cliquez le bouton ci-dessous pour accéder
+        à la page Steam du jeu.
+      </p>
+      <a href="https://store.steampowered.com/app/322170/Geometry_Dash/" class="btn btn-primary">Page Steam</a>
+    </div>
+  </div>
+</div>
 
     <footer>
       Projet étudiant réalisé par David. Techniques d'intégration multimédia,
