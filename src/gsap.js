@@ -17,4 +17,11 @@ export function gsapAnimations() {
       toggleActions: "play none none none",
     },
   });
+
+  gsap.from(".hero-animation", {
+  opacity: 0,
+  y: 50,
+  duration: 1,
+  ease: "power2.out",
+});
 }

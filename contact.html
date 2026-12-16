@@ -68,31 +68,55 @@
     <main>
       <div
         class="hero min-h-screen"
-        style="background-image: url(&quot;./src/assets/gd_gameplay.jpg&quot;)"
+        style="background-image: url(./src/assets/gd_gameplay.jpg)"
       >
         <div class="hero-overlay"></div>
 
         <div class="hero-content w-full text-neutral-content text-center">
           <div class="w-full max-w-[800px]">
             <h1 class="mb-5 text-4xl font-bold">Contact</h1>
+            <section class=" bg-base-200 border-base-300 rounded-box w-xl border p-4 flex flex-col gap-4 w-full max-w-xl mx-auto">
+              <form
+                id="formulaire-contact"
+                class="flex flex-col gap-4 max-w-xl"
+              >
+                <label class="floating-label">
+                  <span>Courriel</span>
+                  <input
+                    type="email"
+                    name="courriel"
+                    placeholder="Courriel"
+                    class="input w-full"
+                    required
+                  />
+                </label>
 
-            <fieldset
-              class="fieldset flex flex-col bg-base-200 border-base-300 rounded-box w-full border p-4"
-            >
-              <legend class="fieldset-legend">Login</legend>
+                <label class="floating-label">
+                  <span>Sujet</span>
+                  <input
+                    type="text"
+                    name="sujet"
+                    placeholder="Sujet"
+                    class="input w-full"
+                    required
+                  />
+                </label>
 
-              <label class="label">Email</label>
-              <input type="email" class="input w-full" placeholder="Email" />
+                <label class="floating-label">
+                  <span>Message</span>
+                  <textarea
+                    name="message"
+                    placeholder="Message"
+                    class="textarea w-full"
+                    required
+                  ></textarea>
+                </label>
 
-              <label class="label">Password</label>
-              <input
-                type="password"
-                class="input w-full"
-                placeholder="Password"
-              />
+                <button type="submit" class="btn btn-primary">Envoyer</button>
 
-              <button class="btn btn-neutral mt-4">Login</button>
-            </fieldset>
+                <div id="retour-envoi" role="alert"></div>
+              </form>
+            </section>
           </div>
         </div>
       </div>
