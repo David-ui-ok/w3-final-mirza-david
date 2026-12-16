@@ -1,5 +1,8 @@
 import emailjs from "@emailjs/browser";
 
+const sonSucces = new Audio("./src/assets/gd_achievement_sfx.mp3");
+const sonErreur = new Audio("./src/assets/access_denied.mp3");
+
 const formulaire = document.querySelector("#formulaire-contact");
 console.log("Formulaire détecté :", formulaire);
 
@@ -32,12 +35,15 @@ if (formulaire) {
         console.log("Courriel envoyé avec succès !");
         formulaire.reset();
         popup.showModal();
-        // + son, animation 🤷
+        sonSucces.currentTime = 0;
+        sonSucces.play();
       })
       .catch((erreur) => {
         // ❌ Erreur
         console.log("Erreur EmailJS :", erreur);
         popupErreur.showModal();
+        sonErreur.currentTime = 0;
+        sonErreur.play();
       })
       .finally(() => {
         bouton.disabled = false;

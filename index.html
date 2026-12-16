@@ -1,6 +1,6 @@
 <!doctype html>
 
-<html lang="fr" data-theme="aqua">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,9 +14,11 @@
       </div>
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Accueil</a></li>
+          <li><a class="text-primary" href="./index.html">Accueil</a></li>
           <li><a href="./jeu.html">Jeu</a></li>
           <li><a href="./contact.html">Contact</a></li>
+          <li class="menu-disabled"><span>-</span></li>
+          <li><a id="bouton-musique">Musique<i class="icon icon-play"></i></a></li>
         </ul>
       </div>
       <div class="navbar-end">
@@ -39,7 +41,6 @@
           </svg>
           <input
             type="checkbox"
-            value="synthwave"
             class="toggle theme-controller"
           />
           <svg
@@ -63,7 +64,8 @@
     <div>
       <div
         class="hero min-h-screen"
-        style="background-image: url(./src/assets/gd_hero.jpg)"
+        style="background-image: url(./src/assets/gd_hero.webp)"
+        loading="lazy"
       >
         <div class="hero-overlay"></div>
         <div class="hero-content hero-animation text-neutral-content text-center">
