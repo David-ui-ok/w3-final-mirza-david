@@ -12,15 +12,17 @@
         <div class="navbar-start">
           <p class="flex flex-start text-xl">Geometry Dash</p>
         </div>
-      <div class="navbar-center hidden lg:flex">
-        <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Accueil</a></li>
-          <li><a class="text-primary" href="./jeu.html">Jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
-          <li class="menu-disabled"><span>-</span></li>
-          <li><a id="bouton-musique">Musique<i class="icon icon-play"></i></a></li>
-        </ul>
-      </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a class="text-primary" href="./jeu.html">Jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li class="menu-disabled"><span>-</span></li>
+            <li>
+              <a id="bouton-musique">Musique<i class="icon icon-play"></i></a>
+            </li>
+          </ul>
+        </div>
         <div class="navbar-end">
           <label class="flex cursor-pointer gap-2">
             <svg
@@ -62,7 +64,7 @@
       </div>
     </header>
     <main>
-      <section
+      <div
         class="bg-base-300 flex flex-col items-center justify-center gap-4 w-full"
       >
         <h1 class="text-5xl font-bold text-center mt-8">Le concept du jeu</h1>
@@ -72,10 +74,10 @@
           différents obstacles en sautant au bon moment. Le joueur met en
           pratique les trois compétences suivantes :
         </p>
-        <section
+        <div
           class="grid grid-cols-1 md:grid-cols-3 gap-4 w-full max-w-6xl mx-auto px-4 mt-4"
         >
-          <section>
+          <div>
             <div
               class="card card-animation bg-primary text-primary-content w-full h-32"
             >
@@ -103,8 +105,8 @@
                 </h2>
               </div>
             </div>
-          </section>
-          <section>
+          </div>
+          <div>
             <div
               class="card card-animation bg-primary text-primary-content w-full h-32"
             >
@@ -132,8 +134,8 @@
                 </h2>
               </div>
             </div>
-          </section>
-          <section>
+          </div>
+          <div>
             <div
               class="card card-animation bg-primary text-primary-content w-full h-32"
             >
@@ -170,10 +172,10 @@
                 </h2>
               </div>
             </div>
-          </section>
-        </section>
-      </section>
-      <section>
+          </div>
+        </div>
+      </div>
+      <div>
         <div class="py-16 bg-base-300">
           <h2 class="text-3xl font-bold text-center mb-12">
             Le parcours du joueur
@@ -226,15 +228,17 @@
             </div>
           </div>
         </div>
-      </section>
-      <section>
+      </div>
+      <div>
         <h1 class="text-5xl font-bold text-center mt-8">
           Les contrôles du jeu
         </h1>
-        <section
+        <div
           class="flex flex-col md:flex-row items-center justify-center gap-4 px-4 mt-8"
         >
-          <div class="card card-animation bg-primary text-primary-content w-full max-w-100 h-56">
+          <div
+            class="card card-animation bg-primary text-primary-content w-full max-w-100 h-56"
+          >
             <div class="card-body">
               <div class="flex flex-row items-center justify-center gap-4">
                 <svg
@@ -278,7 +282,9 @@
               <p>Toucher l'écran pour faire sauter le cube.</p>
             </div>
           </div>
-          <div class="card card-animation bg-primary text-primary-content w-full max-w-100 h-56">
+          <div
+            class="card card-animation bg-primary text-primary-content w-full max-w-100 h-56"
+          >
             <div class="card-body">
               <div class="flex flex-row items-center justify-center gap-4">
                 <svg
@@ -316,40 +322,110 @@
                   <rect x="5" y="2" width="14" height="20" rx="7" />
                   <path d="M12 6v4" />
                 </svg>
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-keyboard preview-icon"
-                >
-                  <path d="M10 8h.01" />
-                  <path d="M12 12h.01" />
-                  <path d="M14 8h.01" />
-                  <path d="M16 12h.01" />
-                  <path d="M18 8h.01" />
-                  <path d="M6 8h.01" />
-                  <path d="M7 16h10" />
-                  <path d="M8 12h.01" />
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                </svg>
+                <kbd class="kbd kbd-md">Espace</kbd>
+                <kbd class="kbd">⇧</kbd>
+                <kbd class="kbd">W</kbd>
               </div>
               <p>
-                Appuyer soit sur la barre d'espace ou fait un clic gauche sur la
-                souris pour faire sauter le cube.
+                Appuyer soit sur la barre d'espace, le bouton flèche vers le
+                haut, le bouton W ou faire un clic gauche sur la souris pour faire sauter le
+                cube.
               </p>
             </div>
           </div>
-        </section>
-      </section>
+        </div>
+      </div>
+      <div
+        class="bg-base-300 py-16 flex flex-col items-center justify-center gap-4 w-full mt-8"
+      >
+        <h1 class="text-5xl font-bold">Niveaux officiels</h1>
+        <p class="mt-4 px-4 w-full max-w-4xl mx-auto text-center">
+          Geometry Dash propose une série de niveaux officiels créés par le
+          développeur du jeu. Chacun possède sa propre musique, ses propres
+          obstacles et son propre style visuel. Les niveaux permettent également
+          au joueur de découvrir de nouvelles mécaniques de jeu. Voici
+          quelques-uns des niveaux officiels les plus connus :
+        </p>
+        <div
+          id="galerie-niveaux"
+          class="grid grid-cols-1 md:grid-cols-3 gap-4 px-4 mt-8"
+        >
+          <a
+            href="./src/assets/stereo_madness.webp"
+            data-pswp-width="1920"
+            data-pswp-height="1080"
+          >
+            <img
+              class="w-full h-40 object-cover rounded-box"
+              src="./src/assets/stereo_madness.webp"
+              alt="Stereo Madness"
+            />
+          </a>
+
+          <a
+            href="./src/assets/polargeist.webp"
+            data-pswp-width="1920"
+            data-pswp-height="1080"
+          >
+            <img
+              class="w-full h-40 object-cover rounded-box"
+              src="./src/assets/polargeist.webp"
+              alt="Polargeist"
+            />
+          </a>
+
+          <a
+            href="./src/assets/base_after_base.webp"
+            data-pswp-width="1920"
+            data-pswp-height="1080"
+          >
+            <img
+              class="w-full h-40 object-cover rounded-box"
+              src="./src/assets/base_after_base.webp"
+              alt="Base After Base"
+            />
+          </a>
+
+          <a
+            href="./src/assets/cant_let_go.webp"
+            data-pswp-width="1920"
+            data-pswp-height="1080"
+          >
+            <img
+              class="w-full h-40 object-cover rounded-box"
+              src="./src/assets/cant_let_go.webp"
+              alt="Can't Let Go"
+            />
+          </a>
+
+          <a
+            href="./src/assets/jumper.webp"
+            data-pswp-width="1920"
+            data-pswp-height="1080"
+          >
+            <img
+              class="w-full h-40 object-cover rounded-box"
+              src="./src/assets/jumper.webp"
+              alt="Jumper"
+            />
+          </a>
+
+          <a
+            href="./src/assets/time_machine.webp"
+            data-pswp-width="1920"
+            data-pswp-height="1080"
+          >
+            <img
+              class="w-full h-40 object-cover rounded-box"
+              src="./src/assets/time_machine.webp"
+              alt="Time Machine"
+            />
+          </a>
+        </div>
+      </div>
     </main>
     <footer
-      class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4 mt-8"
+      class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
     >
       <p>
         Projet étudiant réalisé par David. Techniques d'intégration multimédia,

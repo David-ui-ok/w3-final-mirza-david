@@ -3,6 +3,7 @@ import '@fontsource/geist-sans';
 import '@fontsource/audiowide/400.css';
 import "./contact.js";
 import "./musique.js";
+import "./photoswipe.js";
 import { gsapAnimations } from "./gsap.js"
 
 gsapAnimations()
