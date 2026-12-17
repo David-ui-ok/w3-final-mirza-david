@@ -1,7 +1,9 @@
 import gsap from "gsap";
+import { ScrambleTextPlugin } from "gsap/ScrambleTextPlugin";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrambleTextPlugin);
 
 export function gsapAnimations() {
   // Animation des cartes
@@ -28,6 +30,22 @@ export function gsapAnimations() {
       y: 50,
       duration: 1,
       ease: "power2.out",
+    });
+  }
+
+  // Animation ScrambleText du titre
+  if (document.querySelector("#titre-niveaux")) {
+    gsap.to("#titre-niveaux", {
+      duration: 2,
+      scrambleText: {
+        text: "Niveaux officiels",
+        chars: "upperAndLowerCase",
+      },
+      scrollTrigger: {
+        trigger: "#titre-niveaux",
+        start: "top 80%",
+        toggleActions: "play none none none",
+      },
     });
   }
 }
