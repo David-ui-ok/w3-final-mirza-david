@@ -5,9 +5,6 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
-  devtools: {
-    apply: "build",
-  },
   base: "/w3-final-mirza-david/",
   build: {
     rolldownOptions: {
