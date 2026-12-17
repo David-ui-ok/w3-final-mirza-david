@@ -8,7 +8,7 @@ export default defineConfig({
   devtools: {
     apply: "build",
   },
-  base: "./",
+  base: "/w3-final-mirza-david/",
   build: {
     rolldownOptions: {
       input: {
